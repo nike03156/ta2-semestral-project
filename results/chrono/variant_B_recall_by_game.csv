@@ -1,0 +1,13 @@
+game,train pairs,test AI reviews,recall AI,missed
+Battlefield 2042,45,612,0.923202614379085,47
+Cyberpunk 2077,352,308,0.987012987012987,4
+Fallout 76,415,251,0.9681274900398407,8
+Hades,460,201,0.9850746268656716,3
+Hollow Knight,552,101,0.9801980198019802,2
+PUBG: Battlegrounds,551,83,0.9518072289156626,4
+Portal 2,591,69,1.0,0
+Sid Meier's Civilization VI,567,83,0.9518072289156626,4
+Slay the Spire,528,135,0.9925925925925926,1
+Stardew Valley,556,86,1.0,0
+Terraria,592,54,1.0,0
+The Witcher 3: Wild Hunt,547,79,1.0,0

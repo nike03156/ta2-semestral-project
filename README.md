@@ -40,6 +40,7 @@ All models are trained on the Mistral `train` split only. **Test** = Mistral rev
 - **The unseen generator is the real problem:** on Qwen the models range from 78% to 88%. The pre-trained DistilBERT and the simple MLP generalise best; the more complex models trained from scratch generalise worst (CNN 82%, BiLSTM 78%): they learn the training generator's style. Even the best model misses about a quarter of Qwen reviews.
 - **Simple giveaways:** humans start with a lowercase letter (21%), write a lowercase "i" (10%) or skip apostrophes (8%); Mistral and Qwen never do. AI writes about the game's known features (*mind-bending*, *Appalachia*, *Geralt*), people about their purchase and patches (*refund*, *sale*, *fixed*, *edit*).
 - **Accuracy is not enough:** the simple features reach 91.6% but would flag 12% of real players.
+- **Time check:** trained on each game's older reviews and tested on newer ones, the false-positive rate is the same as with a random split of equal size (1.4% vs 1.3%); see `notebooks/07_chronological_eval.ipynb` and `results/chrono/`.
 - Each neural model was trained once; differences of 1–2 points may be noise. No hyperparameter tuning (see notebook 04 for why). The model architectures (MLP, CNN, BiLSTM, DistilBERT settings) are adapted from Kryštof Žák's earlier coursework (4IZ175, sentiment classification); what was changed for this task and why is listed at the start of notebook 04.
 
 ## Analysed failure cases

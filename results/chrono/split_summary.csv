@@ -1,0 +1,16 @@
+variant,set,part,reviews,share AI,from,to
+A within-game,test,Mistral pairs,3550,0.5,2020-06-19,2022-11-25
+A within-game,test,Qwen pairs,1076,0.5,2020-07-10,2022-11-25
+A within-game,test,reserve humans,3305,0.0,2020-06-19,2022-11-25
+A within-game,train,Mistral pairs,12368,0.5,2015-01-12,2022-07-11
+A within-game,val,Mistral pairs,1392,0.5,2019-06-19,2022-07-12
+B global cutoff 2022,test,Mistral pairs,4124,0.5,2022-01-06,2022-11-25
+B global cutoff 2022,test,Qwen pairs,1326,0.5,2022-01-06,2022-11-25
+B global cutoff 2022,test,reserve humans,3942,0.0,2022-01-06,2022-11-25
+B global cutoff 2022,train,Mistral pairs,11512,0.5,2015-01-12,2021-11-22
+B global cutoff 2022,val,Mistral pairs,1642,0.5,2020-07-10,2021-11-26
+R random control,test,Mistral pairs,3550,0.5,2015-01-14,2022-11-25
+R random control,test,Qwen pairs,1076,0.5,2020-07-10,2022-11-25
+R random control,test,reserve humans,3305,0.0,2020-06-19,2022-11-25
+R random control,train,Mistral pairs,12368,0.5,2015-01-12,2022-11-25
+R random control,val,Mistral pairs,1392,0.5,2015-02-07,2022-11-24

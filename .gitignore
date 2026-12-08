@@ -24,3 +24,6 @@ data/ai/
 
 # combined dataset with review text
 data/final/
+
+# local copy of Drive results (model predictions)
+data/results/
